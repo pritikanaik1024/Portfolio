@@ -1,4 +1,6 @@
 # 🌐 Pritika Naik – Developer Portfolio
+🚀 Live Portfolio  
+https://pritika-naik-portfolio.netlify.app
 
 This repository contains the source code for my personal portfolio website.
 
